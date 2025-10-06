@@ -4,8 +4,8 @@
   "description": "backend side",
   "main": "server.js",
   "scripts": {
-    "dev": "nodemon server.js",
-    "start": "set NODE_ENV=production && node server.js",
+    "dev": "node init && nodemon server.js",
+    "start": "node init && set NODE_ENV=production && node server.js",
     "client": "cd client && npm start",
     "client-install": "cd client && npm install",
     "install-all": "npm install && cd client && npm install"
